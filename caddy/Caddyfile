@@ -1,0 +1,14 @@
+ {
+    local_certs
+ }
+
+ auth.localhost {
+    encode gzip
+    reverse_proxy frontend:5173
+ }
+
+ backend.auth.localhost {
+    reverse_proxy backend:3500
+ }
+
+ 

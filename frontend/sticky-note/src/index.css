@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+ .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  @layer base {
+  option:checked {
+    /* This will only work in Firefox, other browsers ignore it */
+    background-color: rgb(55, 65, 81); /* bg-blue-500 */
+    color: #ffffff; /* text-white */
+   
+  }
+
+  option:checked{
+    color: blue;
+  }
+
+  option::picker(select){
+    background-color: rgb(55, 65, 81);
+  }
+ 
+}

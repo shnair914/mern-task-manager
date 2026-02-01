@@ -1,0 +1,1 @@
+FROM shnair914/mongo:8.0.17
